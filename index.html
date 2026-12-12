@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#0d1230" />
+    <title>Meteor Factory Tycoon</title>
+    <!-- CrazyGames HTML5 SDK v3 (docs: load in <head> before game code). The game also runs without it. -->
+    <script src="https://sdk.crazygames.com/crazygames-sdk-v3.js"></script>
+    <script type="module" crossorigin src="./assets/index-C2Wu-Ciu.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CPs82Qbe.css">
+  </head>
+  <body>
+    <div id="world"></div>
+    <!-- Title shows instantly (plain HTML/CSS); PLAY starts loading the game. -->
+    <div id="title" class="screen">
+      <div class="sky"><i class="meteor m1"></i><i class="meteor m2"></i><i class="planet"></i></div>
+      <h1><span class="t1">METEOR</span><span class="t2">FACTORY</span><span class="t3">TYCOON</span></h1>
+      <button id="play">PLAY</button>
+    </div>
+    <div id="loading" class="screen" hidden>
+      <div class="sky"><i class="planet"></i></div>
+      <h2>Preparing your station…</h2>
+      <div class="lbar"><i id="lfill"></i></div>
+      <p id="ltip"></p>
+    </div>
+    <div id="hud">
+      <div class="top">
+        <button id="gear" class="round" aria-label="Settings"><svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor" aria-hidden="true"><path d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.3 7.3 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.3 7.3 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.2 1.6 2 3.5 2.5-1a7.3 7.3 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.3 7.3 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></button>
+        <div class="level">
+          <div class="levelbar"><span class="star">★</span><div class="track"><div id="lvfill"></div></div><span id="lvtext">0/5</span></div>
+          <div id="objective"></div>
+        </div>
+        <div class="cash"><span class="coin">$</span><span id="cash">0</span></div>
+      </div>
+      <div id="inventory"></div>
+      <button id="goal" aria-label="Tasks"></button>
+      <div id="boost" hidden></div>
+      <div id="banner" hidden><b>TASK DONE!</b><span id="bannertext"></span></div>
+      <div id="coins"></div>
+      <div id="card" hidden></div>
+      <button id="action" hidden><span id="actlabel">DIG</span><small class="key">E</small></button>
+      <div id="joystick"><div id="knob"></div></div>
+      <div id="toast" hidden></div>
+      <div id="popups"></div>
+      <div id="settings" class="modal" hidden>
+        <div class="sheet">
+          <h2>Settings</h2>
+          <p class="hint">Tap outside to close</p>
+          <button id="musicbtn" class="toggle">MUSIC: ON</button>
+          <button id="sfxbtn" class="toggle">SOUND: ON</button>
+        </div>
+      </div>
+      <div id="tasks" class="modal" hidden>
+        <div class="sheet">
+          <h2>Tasks</h2>
+          <p class="hint">Each task done: +10% profit forever. Tap outside to close</p>
+          <ol id="tasklist"></ol>
+        </div>
+      </div>
+      <div id="offline" class="modal" hidden>
+        <div class="sheet">
+          <h2>Welcome back!</h2>
+          <p id="offtext"></p>
+          <button id="offbtn" class="go">COLLECT</button>
+        </div>
+      </div>
+      <div id="help">WASD / arrows: move · E: action · click the card buttons to buy</div>
+    </div>
+  </body>
+</html>
