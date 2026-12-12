@@ -7,8 +7,8 @@
     <title>Meteor Factory Tycoon</title>
     <!-- CrazyGames HTML5 SDK v3 (docs: load in <head> before game code). The game also runs without it. -->
     <script src="https://sdk.crazygames.com/crazygames-sdk-v3.js"></script>
-    <script type="module" crossorigin src="./assets/index-UtdKDI4g.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CSruDbbz.css">
+    <script type="module" crossorigin src="./assets/index-DDEHR67Q.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CTmwzOrr.css">
   </head>
   <body>
     <div id="world"></div>
@@ -38,7 +38,13 @@
       <div id="boost" hidden></div>
       <div id="banner" hidden><b>TASK DONE!</b><span id="bannertext"></span></div>
       <div id="coins"></div>
-      <div id="card" hidden></div>
+      <div id="panel">
+        <button id="ptoggle">⬆ UPGRADES</button>
+        <div class="pbody">
+          <div class="phead"><div id="ptabs"></div><button id="pclose" aria-label="Close upgrades">✕</button></div>
+          <div id="card"></div>
+        </div>
+      </div>
       <button id="action" hidden><span id="actlabel">DIG</span><small class="key">E</small></button>
       <div id="joystick"><div id="knob"></div></div>
       <div id="toast" hidden></div>
@@ -65,7 +71,7 @@
           <button id="offbtn" class="go">COLLECT</button>
         </div>
       </div>
-      <div id="help">WASD / arrows: move · E: action · click the card buttons to buy</div>
+      <div id="help">WASD / arrows: move · E: action · buy upgrades in the panel on the right</div>
     </div>
   </body>
 </html>
