@@ -7,11 +7,12 @@
     <title>Meteor Factory Tycoon</title>
     <!-- CrazyGames HTML5 SDK v3 (docs: load in <head> before game code). The game also runs without it. -->
     <script src="https://sdk.crazygames.com/crazygames-sdk-v3.js"></script>
-    <script type="module" crossorigin src="./assets/index-BlL90Ngl.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-C4-IRaNT.css">
+    <script type="module" crossorigin src="./assets/index-BhgkoBXc.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B95DkmL1.css">
   </head>
   <body>
     <div id="world"></div>
+    <div id="rotate"><i></i>Turn your phone sideways to play</div>
     <!-- Title shows instantly (plain HTML/CSS); PLAY starts loading the game. -->
     <div id="title" class="screen">
       <div class="sky"><i class="meteor m1"></i><i class="meteor m2"></i><i class="planet"></i></div>
@@ -36,6 +37,7 @@
       <div id="inventory"></div>
       <button id="goal" aria-label="Tasks"></button>
       <div id="boost" hidden></div>
+      <div id="confetti"></div>
       <div id="banner" hidden><b>TASK DONE!</b><span id="bannertext"></span></div>
       <div id="coins"></div>
       <div id="panel">
